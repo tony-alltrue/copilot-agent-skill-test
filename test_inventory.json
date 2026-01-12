@@ -1,0 +1,28 @@
+{
+  "$schema": "https://schemas.botframework.com/schemas/skills/v2.1/skill-manifest.json",
+  "$id": "InventorySkillTest",
+  "name": "Inventory Skill",
+  "version": "1.0",
+  "description": "A test skill for automated discovery software validation.",
+  "publisherName": "Your Name",
+  "endpoints": [
+    {
+      "name": "default",
+      "protocol": "BotFrameworkV3",
+      "description": "The production endpoint for the skill.",
+      "endpointUrl": "https://your-bot-service.azurewebsites.net/api/messages",
+      "msAppId": "00000000-0000-0000-0000-000000000000"
+    }
+  ],
+  "activities": {
+    "CheckWarehouse": {
+      "type": "event",
+      "name": "CheckWarehouse",
+      "description": "Triggers a deep-link warehouse search."
+    },
+    "message": {
+      "type": "message",
+      "description": "Standard message activity for conversational discovery."
+    }
+  }
+}
